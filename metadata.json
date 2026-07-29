@@ -1,0 +1,6 @@
+{
+  "name": "CENTURY 2l Global",
+  "description": "Premium global real estate platform with international property search, customer accounts, live support, and owner administration portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

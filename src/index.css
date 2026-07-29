@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  --color-gold-50: #fbf8f1;
+  --color-gold-100: #f6efe0;
+  --color-gold-200: #eadcb9;
+  --color-gold-300: #ddc48c;
+  --color-gold-400: #d1ab5f;
+  --color-gold-500: #C5A059;
+  --color-gold-600: #b08d48;
+  --color-gold-700: #937238;
+  --color-gold-800: #775c32;
+  --color-gold-900: #624b2b;
+
+  --color-editorial-dark: #0a0a0a;
+  --color-editorial-card: #121212;
+  --color-editorial-elevated: #181818;
+  --color-editorial-cream: #f4f1ea;
+  --color-editorial-paper: #faf8f5;
+  --color-editorial-gold: #C5A059;
+  --color-editorial-gold-hover: #b08d48;
+  --color-editorial-border: #222222;
+}
+
+/* Editorial Aesthetic Custom Utilities */
+@layer utilities {
+  .bg-editorial-dark {
+    background-color: #0a0a0a;
+  }
+  .bg-editorial-card {
+    background-color: #121212;
+  }
+  .bg-editorial-elevated {
+    background-color: #181818;
+  }
+  .bg-editorial-cream {
+    background-color: #f4f1ea;
+  }
+  .bg-editorial-paper {
+    background-color: #faf8f5;
+  }
+  .text-editorial-gold {
+    color: #C5A059;
+  }
+  .bg-editorial-gold {
+    background-color: #C5A059;
+  }
+  .border-editorial-gold {
+    border-color: #C5A059;
+  }
+  .border-editorial-muted {
+    border-color: rgba(197, 160, 89, 0.2);
+  }
+  .editorial-font-serif {
+    font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+  }
+  .editorial-font-garamond {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+  .editorial-gold-gradient {
+    background: linear-gradient(135deg, #E6CA85 0%, #C5A059 50%, #987532 100%);
+  }
+  .editorial-gold-text {
+    background: linear-gradient(135deg, #F0DBA5 0%, #C5A059 60%, #987532 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .editorial-gold-border {
+    border-image: linear-gradient(to right, #C5A059, #987532, #C5A059) 1;
+  }
+}
+
+/* Custom Scrollbar for Editorial Dark Theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2a2a;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A059;
+}
+
